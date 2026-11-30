@@ -3,7 +3,8 @@
 
 Документация:
 
-[docs/ИССЛЕДОВАНИЕ СИСТЕМЫ.docx](https://github.com/garry-nn/price_tracing/blob/main/docs/%D0%98%D0%A1%D0%A1%D0%9B%D0%95%D0%94%D0%9E%D0%92%D0%90%D0%9D%D0%98%D0%95%20%D0%A1%D0%98%D0%A1%D0%A2%D0%95%D0%9C%D0%AB.docx)
+
+[1. ИССЛЕДОВАНИЕ СИСТЕМЫ.docx](https://github.com/garry-nn/price_tracing/blob/main/docs/system_research.md)
 
    1.1. Проблема
    1.2. Цель: Ценность, задачи, метрики.
