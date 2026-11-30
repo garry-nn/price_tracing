@@ -4,7 +4,7 @@
 Документация:
 
 
-[1. ИССЛЕДОВАНИЕ СИСТЕМЫ.docx](https://github.com/garry-nn/price_tracing/blob/main/docs/system_research.md)
+[1. ИССЛЕДОВАНИЕ СИСТЕМЫ](https://github.com/garry-nn/price_tracing/blob/main/docs/system_research.md)
 
    1.1. Проблема
    1.2. Цель: Ценность, задачи, метрики.
